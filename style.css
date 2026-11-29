@@ -1,0 +1,154 @@
+.open-sans-normal {
+ font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  background-color: #f8f8ff;
+  color: #252432;
+} 
+
+/* Shared style */
+.btn-primary{
+    background-color: #4E47FF;
+    color: white;
+    font-weight:600;
+    font-size: 15px;
+    text-decoration: none;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    
+}
+
+.btn-primary:hover
+{
+    background-color: #3b34e6;
+    
+}
+
+.container{
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+/* header */
+.header{
+    background-image: url('Hero-bg.png');
+    background-repeat: repeat;
+}
+ /* navigation */
+ 
+ .nav-logo{
+    color: #4e47ff;
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 36px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    
+    
+}
+
+/* bnner */
+.banner{
+   
+    
+    
+    text-align: center;
+    padding: 40px 20px 100px;
+    max-width: 780px;
+    margin: 0 auto;
+
+}
+
+.banner-title{
+    font-size: 56px;
+    font-weight: 700px;
+    line-height: 1.2;
+    color: #252432;
+}
+
+
+/* section 1 */
+
+main{
+    max-width: ;
+}
+.section-one{
+    width: 1140px;
+    display:flex ;
+    gap: auto;
+    justify-content: space-between;
+    align-items: center;
+    margin: 100px auto;
+    
+}
+.action-text{
+width: 400px;
+padding-left: 200px;
+}
+.action-text h1{
+    margin-bottom: 14px;
+    font-size: 42px ;
+}
+.action-text p{
+    color: #7c7d8e;
+    
+    
+}
+.action-image , img{
+    height: 328px;
+    width: 403px;
+    border: none;
+    border-radius: 48px;
+    padding: 0px 24px;
+}
+
+/* sector 2 */
+.section-two{
+    width: 1140px;
+    height: 306px;
+    background-color:rgb(238, 233, 233) ;
+    text-align: center;
+    
+    align-items: center;
+    margin: 100px auto;
+    border-radius: 24px;
+    text-align: center;
+}
+.section-two-main{
+    padding: 50px 80px;
+}
+.section-two h3{
+    font-size: 38px;
+    font-weight: bold;
+    margin: 0 auto;
+}
+.para-style{
+    color: #4E47FF;
+    font-size: 80px;
+    font-weight: bold;
+    margin: 0 auto;
+}
+.para-style-tow{
+  color: rgb(117, 121, 122);
+  font-size: 20px;
+  margin: 0 auto;
+ 
+}
+.section-conteiner{
+     
+    display:flex ;
+    gap: 158px;
+    justify-content: center;
+    align-items: center;
+    padding-top: 40px;
+}
